@@ -1,6 +1,6 @@
 pytest-homeassistant-custom-component==0.13.375
 samsungtvws[async,encrypted]==3.0.6
-ruff==0.17.5
+ruff==0.17.6
 home-assistant-frontend==20260930.5
 hassil==3.12.1
 home-assistant-intents==2026.10.6
